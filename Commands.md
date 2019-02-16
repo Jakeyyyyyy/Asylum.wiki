@@ -1,0 +1,31 @@
+# Public Commands:
+-help
+-links
+-portfolio [@user]
+-tos
+-new
+
+-add
+-ban
+-casino
+-clear
+-close
+-complete
+-cut
+-embed
+-hr
+-info
+-init
+-invoice
+-kick
+-lookup
+-mute
+-new
+-paypal
+-pending
+-ping
+-remove
+-revert
+-serverinfo
+-status
+-ticketinfo
